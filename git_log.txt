@@ -1,0 +1,313 @@
+﻿================================================================================
+                   FDT AGENT - LOCAL GIT COMMIT LOG HISTORY                     
+================================================================================
+ExportedAt: 2026-12-03 01:29:14 UTC
+
+--- CONTRIBUTORS SUMMARY ---
+18	Nguyễn Đăng Thắng (2415053122339) <2415053122339@fdt.ute.udn.vn>
+
+--- MACHINE READABLE COMMITS ---
+COMMIT_ROW|772b784e30154bcde603a7fd6dc3c77460efa4f0|772b784|Nguyễn Đăng Thắng (2415053122339)|2415053122339@fdt.ute.udn.vn|Nguyễn Đăng Thắng (2415053122339)|2415053122339@fdt.ute.udn.vn|2026-12-03T08:29:13+07:00|FDT Agent Auto-Commit [08:29:12]: Tự động sao lưu commit trước khi nộp bài
+COMMIT_ROW|d9f2b8ac464d0fbbbcc573ad62757f0513cb989c|d9f2b8a|Nguyễn Đăng Thắng (2415053122339)|2415053122339@fdt.ute.udn.vn|Nguyễn Đăng Thắng (2415053122339)|2415053122339@fdt.ute.udn.vn|2026-12-03T08:25:22+07:00|FDT Agent Autosave [08:25:22]: Tự động sao lưu tiến độ làm bài định kỳ
+COMMIT_ROW|1426088fb90cfac74c57f548fedc20861d26085a|1426088|Nguyễn Đăng Thắng (2415053122339)|2415053122339@fdt.ute.udn.vn|Nguyễn Đăng Thắng (2415053122339)|2415053122339@fdt.ute.udn.vn|2026-12-03T08:24:19+07:00|Bo sung 1: Cap nhat cach ly vat tu theo ma va giao dien tong
+COMMIT_ROW|d8b95ad22a736b75f394f6d4159535263c01b4e4|d8b95ad|Nguyễn Đăng Thắng (2415053122339)|2415053122339@fdt.ute.udn.vn|Nguyễn Đăng Thắng (2415053122339)|2415053122339@fdt.ute.udn.vn|2026-12-03T08:20:21+07:00|FDT Agent Autosave [08:20:21]: Tự động sao lưu tiến độ làm bài định kỳ
+COMMIT_ROW|6c67e02e691436fc50e4500f9dc1e997af3007d6|6c67e02|Nguyễn Đăng Thắng (2415053122339)|2415053122339@fdt.ute.udn.vn|Nguyễn Đăng Thắng (2415053122339)|2415053122339@fdt.ute.udn.vn|2026-12-03T08:15:20+07:00|FDT Agent Autosave [08:15:20]: Tự động sao lưu tiến độ làm bài định kỳ
+COMMIT_ROW|1ad9843be189e8d7ff68d917fc4af0772b932234|1ad9843|Nguyễn Đăng Thắng (2415053122339)|2415053122339@fdt.ute.udn.vn|Nguyễn Đăng Thắng (2415053122339)|2415053122339@fdt.ute.udn.vn|2026-12-03T08:00:13+07:00|FDT Agent Autosave [08:00:13]: Tự động sao lưu tiến độ làm bài định kỳ
+COMMIT_ROW|79c2cfb366bc0b8bb4c6f89a9f037a033dbfa436|79c2cfb|Nguyễn Đăng Thắng (2415053122339)|2415053122339@fdt.ute.udn.vn|Nguyễn Đăng Thắng (2415053122339)|2415053122339@fdt.ute.udn.vn|2026-12-03T07:56:58+07:00|Moc 5: Chan du lieu sai truoc khi them
+COMMIT_ROW|2bce66cd833f7c1132995cc37f0d8caffca49dd5|2bce66c|Nguyễn Đăng Thắng (2415053122339)|2415053122339@fdt.ute.udn.vn|Nguyễn Đăng Thắng (2415053122339)|2415053122339@fdt.ute.udn.vn|2026-12-03T07:55:13+07:00|FDT Agent Autosave [07:55:12]: Tự động sao lưu tiến độ làm bài định kỳ
+COMMIT_ROW|d68b9e9224bdb08675db4d794982f6edb575f8cb|d68b9e9|Nguyễn Đăng Thắng (2415053122339)|2415053122339@fdt.ute.udn.vn|Nguyễn Đăng Thắng (2415053122339)|2415053122339@fdt.ute.udn.vn|2026-12-03T07:54:13+07:00|Moc 4: Nut Them them vat tu va lam moi RecyclerView
+COMMIT_ROW|81fa8c44a4a0079dc84299e796ec1c72d4de1858|81fa8c4|Nguyễn Đăng Thắng (2415053122339)|2415053122339@fdt.ute.udn.vn|Nguyễn Đăng Thắng (2415053122339)|2415053122339@fdt.ute.udn.vn|2026-12-03T07:51:02+07:00|Moc 3: Gan VatTuAdapter vao RecyclerView va dialog chi tiet
+COMMIT_ROW|7b08c4bcc8c6927612695c18920b0c8e391009a3|7b08c4b|Nguyễn Đăng Thắng (2415053122339)|2415053122339@fdt.ute.udn.vn|Nguyễn Đăng Thắng (2415053122339)|2415053122339@fdt.ute.udn.vn|2026-12-03T07:50:11+07:00|FDT Agent Autosave [07:50:11]: Tự động sao lưu tiến độ làm bài định kỳ
+COMMIT_ROW|809550d4be6573b8bf4a8606f6f3361d7fdd7600|809550d|Nguyễn Đăng Thắng (2415053122339)|2415053122339@fdt.ute.udn.vn|Nguyễn Đăng Thắng (2415053122339)|2415053122339@fdt.ute.udn.vn|2026-12-03T07:45:10+07:00|FDT Agent Autosave [07:45:10]: Tự động sao lưu tiến độ làm bài định kỳ
+COMMIT_ROW|a06afbbb563285709fb9b5ab341e322f9e328fbc|a06afbb|Nguyễn Đăng Thắng (2415053122339)|2415053122339@fdt.ute.udn.vn|Nguyễn Đăng Thắng (2415053122339)|2415053122339@fdt.ute.udn.vn|2026-12-03T07:44:51+07:00|Moc 2: Tao model VatTu, extension va helper QuyTacVatTu_2339
+COMMIT_ROW|69c10e7c50f7b47f1e2bf379d38c33ee8691aaca|69c10e7|Nguyễn Đăng Thắng (2415053122339)|2415053122339@fdt.ute.udn.vn|Nguyễn Đăng Thắng (2415053122339)|2415053122339@fdt.ute.udn.vn|2026-12-03T07:41:26+07:00|Moc 1: Hoan thanh activity_main.xml du cac ID
+COMMIT_ROW|90c0c26bdd4735197648109c954eb2c3d0f2b1c7|90c0c26|Nguyễn Đăng Thắng (2415053122339)|2415053122339@fdt.ute.udn.vn|Nguyễn Đăng Thắng (2415053122339)|2415053122339@fdt.ute.udn.vn|2026-12-03T07:40:11+07:00|FDT Agent Autosave [07:40:11]: Tự động sao lưu tiến độ làm bài định kỳ
+COMMIT_ROW|0fa0486dcd4b5fbad35eef482cb8166ceafc4785|0fa0486|Nguyễn Đăng Thắng (2415053122339)|2415053122339@fdt.ute.udn.vn|Nguyễn Đăng Thắng (2415053122339)|2415053122339@fdt.ute.udn.vn|2026-12-03T07:32:50+07:00|Khoi tao project rong
+COMMIT_ROW|e414cef119999cea9a31ab085910d2dff23abf54|e414cef|Nguyễn Đăng Thắng (2415053122339)|2415053122339@fdt.ute.udn.vn|Nguyễn Đăng Thắng (2415053122339)|2415053122339@fdt.ute.udn.vn|2026-12-03T07:30:09+07:00|FDT Agent Autosave [07:30:09]: Tự động sao lưu tiến độ làm bài định kỳ
+COMMIT_ROW|6cc8db39f4f12a7e6c6c5f605357c0ff9947a306|6cc8db3|Nguyễn Đăng Thắng (2415053122339)|2415053122339@fdt.ute.udn.vn|Nguyễn Đăng Thắng (2415053122339)|2415053122339@fdt.ute.udn.vn|2026-12-03T07:23:56+07:00|FDT Agent: Initialized local project repository
+
+--- DETAILED COMMIT HISTORY WITH FILE STATS ---
+commit 772b784e30154bcde603a7fd6dc3c77460efa4f0
+Author:     Nguyễn Đăng Thắng (2415053122339) <2415053122339@fdt.ute.udn.vn>
+AuthorDate: Thu Dec 3 08:29:13 2026 +0700
+Commit:     Nguyễn Đăng Thắng (2415053122339) <2415053122339@fdt.ute.udn.vn>
+CommitDate: Thu Dec 3 08:29:13 2026 +0700
+
+    FDT Agent Auto-Commit [08:29:12]: Tự động sao lưu commit trước khi nộp bài
+
+ .../nguyendangthang_2415053122339/MainActivity.kt  | 52 +++++++++++++++++++++-
+ .../nguyendangthang_2415053122339/VatTuAdapter.kt  | 12 +----
+ 2 files changed, 52 insertions(+), 12 deletions(-)
+
+commit d9f2b8ac464d0fbbbcc573ad62757f0513cb989c
+Author:     Nguyễn Đăng Thắng (2415053122339) <2415053122339@fdt.ute.udn.vn>
+AuthorDate: Thu Dec 3 08:25:22 2026 +0700
+Commit:     Nguyễn Đăng Thắng (2415053122339) <2415053122339@fdt.ute.udn.vn>
+CommitDate: Thu Dec 3 08:25:22 2026 +0700
+
+    FDT Agent Autosave [08:25:22]: Tự động sao lưu tiến độ làm bài định kỳ
+
+ .../nguyendangthang_2415053122339/MainActivity.kt    | 20 +-------------------
+ 1 file changed, 1 insertion(+), 19 deletions(-)
+
+commit 1426088fb90cfac74c57f548fedc20861d26085a
+Author:     Nguyễn Đăng Thắng (2415053122339) <2415053122339@fdt.ute.udn.vn>
+AuthorDate: Thu Dec 3 08:24:19 2026 +0700
+Commit:     Nguyễn Đăng Thắng (2415053122339) <2415053122339@fdt.ute.udn.vn>
+CommitDate: Thu Dec 3 08:24:19 2026 +0700
+
+    Bo sung 1: Cap nhat cach ly vat tu theo ma va giao dien tong
+
+ .../nguyendangthang_2415053122339/MainActivity.kt  |  7 ++++
+ .../nguyendangthang_2415053122339/VatTuAdapter.kt  | 13 +++++++-
+ .../VatTuModelsAndHelpers.kt                       |  5 ++-
+ app/src/main/res/layout/activity_main.xml          | 38 +++++++++++++++++++++-
+ 4 files changed, 60 insertions(+), 3 deletions(-)
+
+commit d8b95ad22a736b75f394f6d4159535263c01b4e4
+Author:     Nguyễn Đăng Thắng (2415053122339) <2415053122339@fdt.ute.udn.vn>
+AuthorDate: Thu Dec 3 08:20:21 2026 +0700
+Commit:     Nguyễn Đăng Thắng (2415053122339) <2415053122339@fdt.ute.udn.vn>
+CommitDate: Thu Dec 3 08:20:21 2026 +0700
+
+    FDT Agent Autosave [08:20:21]: Tự động sao lưu tiến độ làm bài định kỳ
+
+ .../nguyendangthang_2415053122339/MainActivity.kt  | 25 ++++++++++++++++++++++
+ .../nguyendangthang_2415053122339/VatTuAdapter.kt  |  7 +++++-
+ 2 files changed, 31 insertions(+), 1 deletion(-)
+
+commit 6c67e02e691436fc50e4500f9dc1e997af3007d6
+Author:     Nguyễn Đăng Thắng (2415053122339) <2415053122339@fdt.ute.udn.vn>
+AuthorDate: Thu Dec 3 08:15:20 2026 +0700
+Commit:     Nguyễn Đăng Thắng (2415053122339) <2415053122339@fdt.ute.udn.vn>
+CommitDate: Thu Dec 3 08:15:20 2026 +0700
+
+    FDT Agent Autosave [08:15:20]: Tự động sao lưu tiến độ làm bài định kỳ
+
+ .../nguyendangthang_2415053122339/VatTuAdapter.kt  |  8 ++++-
+ .../VatTuModelsAndHelpers.kt                       |  5 ++-
+ app/src/main/res/layout/activity_main.xml          | 38 +++++++++++++++++++++-
+ 3 files changed, 48 insertions(+), 3 deletions(-)
+
+commit 1ad9843be189e8d7ff68d917fc4af0772b932234
+Author:     Nguyễn Đăng Thắng (2415053122339) <2415053122339@fdt.ute.udn.vn>
+AuthorDate: Thu Dec 3 08:00:13 2026 +0700
+Commit:     Nguyễn Đăng Thắng (2415053122339) <2415053122339@fdt.ute.udn.vn>
+CommitDate: Thu Dec 3 08:00:13 2026 +0700
+
+    FDT Agent Autosave [08:00:13]: Tự động sao lưu tiến độ làm bài định kỳ
+
+ .../nguyendangthang_2415053122339/MainActivity.kt  | 40 ++++++++++++++++++++--
+ 1 file changed, 38 insertions(+), 2 deletions(-)
+
+commit 79c2cfb366bc0b8bb4c6f89a9f037a033dbfa436
+Author:     Nguyễn Đăng Thắng (2415053122339) <2415053122339@fdt.ute.udn.vn>
+AuthorDate: Thu Dec 3 07:56:58 2026 +0700
+Commit:     Nguyễn Đăng Thắng (2415053122339) <2415053122339@fdt.ute.udn.vn>
+CommitDate: Thu Dec 3 07:56:58 2026 +0700
+
+    Moc 5: Chan du lieu sai truoc khi them
+
+ .../nguyendangthang_2415053122339/MainActivity.kt    | 20 +++++++++++++++++---
+ 1 file changed, 17 insertions(+), 3 deletions(-)
+
+commit 2bce66cd833f7c1132995cc37f0d8caffca49dd5
+Author:     Nguyễn Đăng Thắng (2415053122339) <2415053122339@fdt.ute.udn.vn>
+AuthorDate: Thu Dec 3 07:55:13 2026 +0700
+Commit:     Nguyễn Đăng Thắng (2415053122339) <2415053122339@fdt.ute.udn.vn>
+CommitDate: Thu Dec 3 07:55:13 2026 +0700
+
+    FDT Agent Autosave [07:55:12]: Tự động sao lưu tiến độ làm bài định kỳ
+
+ .../nguyendangthang_2415053122339/MainActivity.kt   | 21 ++++++++++++++++++++-
+ 1 file changed, 20 insertions(+), 1 deletion(-)
+
+commit d68b9e9224bdb08675db4d794982f6edb575f8cb
+Author:     Nguyễn Đăng Thắng (2415053122339) <2415053122339@fdt.ute.udn.vn>
+AuthorDate: Thu Dec 3 07:54:13 2026 +0700
+Commit:     Nguyễn Đăng Thắng (2415053122339) <2415053122339@fdt.ute.udn.vn>
+CommitDate: Thu Dec 3 07:54:13 2026 +0700
+
+    Moc 4: Nut Them them vat tu va lam moi RecyclerView
+
+ .../nguyendangthang_2415053122339/MainActivity.kt  | 26 ++++++++++++++++++++++
+ 1 file changed, 26 insertions(+)
+
+commit 81fa8c44a4a0079dc84299e796ec1c72d4de1858
+Author:     Nguyễn Đăng Thắng (2415053122339) <2415053122339@fdt.ute.udn.vn>
+AuthorDate: Thu Dec 3 07:51:02 2026 +0700
+Commit:     Nguyễn Đăng Thắng (2415053122339) <2415053122339@fdt.ute.udn.vn>
+CommitDate: Thu Dec 3 07:51:02 2026 +0700
+
+    Moc 3: Gan VatTuAdapter vao RecyclerView va dialog chi tiet
+
+ .../nguyendangthang_2415053122339/MainActivity.kt  | 50 +++++++++++++++++-----
+ .../nguyendangthang_2415053122339/VatTuAdapter.kt  | 31 ++++++++++++++
+ 2 files changed, 71 insertions(+), 10 deletions(-)
+
+commit 7b08c4bcc8c6927612695c18920b0c8e391009a3
+Author:     Nguyễn Đăng Thắng (2415053122339) <2415053122339@fdt.ute.udn.vn>
+AuthorDate: Thu Dec 3 07:50:11 2026 +0700
+Commit:     Nguyễn Đăng Thắng (2415053122339) <2415053122339@fdt.ute.udn.vn>
+CommitDate: Thu Dec 3 07:50:11 2026 +0700
+
+    FDT Agent Autosave [07:50:11]: Tự động sao lưu tiến độ làm bài định kỳ
+
+ .../nguyendangthang_2415053122339/MainActivity.kt  | 37 +++++++++++++++-------
+ .../nguyendangthang_2415053122339/VatTuAdapter.kt  | 31 ++++++++++++++++++
+ 2 files changed, 57 insertions(+), 11 deletions(-)
+
+commit 809550d4be6573b8bf4a8606f6f3361d7fdd7600
+Author:     Nguyễn Đăng Thắng (2415053122339) <2415053122339@fdt.ute.udn.vn>
+AuthorDate: Thu Dec 3 07:45:10 2026 +0700
+Commit:     Nguyễn Đăng Thắng (2415053122339) <2415053122339@fdt.ute.udn.vn>
+CommitDate: Thu Dec 3 07:45:10 2026 +0700
+
+    FDT Agent Autosave [07:45:10]: Tự động sao lưu tiến độ làm bài định kỳ
+
+ .../VatTuModelsAndHelpers.kt                       | 32 ++++++++++++++++++++++
+ app/src/main/res/layout/item_vat_tu.xml            | 21 ++++++++++++++
+ 2 files changed, 53 insertions(+)
+
+commit a06afbbb563285709fb9b5ab341e322f9e328fbc
+Author:     Nguyễn Đăng Thắng (2415053122339) <2415053122339@fdt.ute.udn.vn>
+AuthorDate: Thu Dec 3 07:44:51 2026 +0700
+Commit:     Nguyễn Đăng Thắng (2415053122339) <2415053122339@fdt.ute.udn.vn>
+CommitDate: Thu Dec 3 07:44:51 2026 +0700
+
+    Moc 2: Tao model VatTu, extension va helper QuyTacVatTu_2339
+
+ .../VatTuModelsAndHelpers.kt                       | 32 ++++++++++++++++++++++
+ 1 file changed, 32 insertions(+)
+
+commit 69c10e7c50f7b47f1e2bf379d38c33ee8691aaca
+Author:     Nguyễn Đăng Thắng (2415053122339) <2415053122339@fdt.ute.udn.vn>
+AuthorDate: Thu Dec 3 07:41:26 2026 +0700
+Commit:     Nguyễn Đăng Thắng (2415053122339) <2415053122339@fdt.ute.udn.vn>
+CommitDate: Thu Dec 3 07:41:26 2026 +0700
+
+    Moc 1: Hoan thanh activity_main.xml du cac ID
+
+ app/src/main/res/layout/activity_main.xml | 59 ++++++++++++++++++++++++-------
+ app/src/main/res/layout/item_vat_tu.xml   | 21 +++++++++++
+ 2 files changed, 68 insertions(+), 12 deletions(-)
+
+commit 90c0c26bdd4735197648109c954eb2c3d0f2b1c7
+Author:     Nguyễn Đăng Thắng (2415053122339) <2415053122339@fdt.ute.udn.vn>
+AuthorDate: Thu Dec 3 07:40:11 2026 +0700
+Commit:     Nguyễn Đăng Thắng (2415053122339) <2415053122339@fdt.ute.udn.vn>
+CommitDate: Thu Dec 3 07:40:11 2026 +0700
+
+    FDT Agent Autosave [07:40:11]: Tự động sao lưu tiến độ làm bài định kỳ
+
+ app/src/main/res/layout/activity_main.xml | 59 ++++++++++++++++++++++++-------
+ app/src/main/res/layout/item_vat_tu.xml   |  0
+ 2 files changed, 47 insertions(+), 12 deletions(-)
+
+commit 0fa0486dcd4b5fbad35eef482cb8166ceafc4785
+Author:     Nguyễn Đăng Thắng (2415053122339) <2415053122339@fdt.ute.udn.vn>
+AuthorDate: Thu Dec 3 07:32:50 2026 +0700
+Commit:     Nguyễn Đăng Thắng (2415053122339) <2415053122339@fdt.ute.udn.vn>
+CommitDate: Thu Dec 3 07:32:50 2026 +0700
+
+    Khoi tao project rong
+
+ app/.gitignore                                     |   1 +
+ app/build.gradle.kts                               |  46 ++++
+ .../ExampleInstrumentedTest.kt                     |  24 ++
+ app/src/main/AndroidManifest.xml                   |  26 +++
+ .../nguyendangthang_2415053122339/MainActivity.kt  |  20 ++
+ app/src/main/keepRules/rules.keep                  |  12 +
+ .../main/res/drawable/ic_launcher_background.xml   | 170 ++++++++++++++
+ .../main/res/drawable/ic_launcher_foreground.xml   |  30 +++
+ app/src/main/res/layout/activity_main.xml          |  19 ++
+ app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml |   6 +
+ .../res/mipmap-anydpi-v26/ic_launcher_round.xml    |   6 +
+ app/src/main/res/mipmap-hdpi/ic_launcher.webp      | Bin 0 -> 1404 bytes
+ .../main/res/mipmap-hdpi/ic_launcher_round.webp    | Bin 0 -> 2898 bytes
+ app/src/main/res/mipmap-mdpi/ic_launcher.webp      | Bin 0 -> 982 bytes
+ .../main/res/mipmap-mdpi/ic_launcher_round.webp    | Bin 0 -> 1772 bytes
+ app/src/main/res/mipmap-xhdpi/ic_launcher.webp     | Bin 0 -> 1900 bytes
+ .../main/res/mipmap-xhdpi/ic_launcher_round.webp   | Bin 0 -> 3918 bytes
+ app/src/main/res/mipmap-xxhdpi/ic_launcher.webp    | Bin 0 -> 2884 bytes
+ .../main/res/mipmap-xxhdpi/ic_launcher_round.webp  | Bin 0 -> 5914 bytes
+ app/src/main/res/mipmap-xxxhdpi/ic_launcher.webp   | Bin 0 -> 3844 bytes
+ .../main/res/mipmap-xxxhdpi/ic_launcher_round.webp | Bin 0 -> 7778 bytes
+ app/src/main/res/values-night/themes.xml           |   7 +
+ app/src/main/res/values/colors.xml                 |   5 +
+ app/src/main/res/values/strings.xml                |   3 +
+ app/src/main/res/values/themes.xml                 |   9 +
+ app/src/main/res/xml/backup_rules.xml              |  13 ++
+ app/src/main/res/xml/data_extraction_rules.xml     |  19 ++
+ .../ExampleUnitTest.kt                             |  17 ++
+ build.gradle.kts                                   |   4 +
+ gradle.properties                                  |  19 ++
+ gradle/gradle-daemon-jvm.properties                |  12 +
+ gradle/libs.versions.toml                          |  24 ++
+ gradle/wrapper/gradle-wrapper.jar                  | Bin 0 -> 45457 bytes
+ gradle/wrapper/gradle-wrapper.properties           |   9 +
+ gradlew                                            | 251 +++++++++++++++++++++
+ gradlew.bat                                        |  94 ++++++++
+ local.properties                                   |  10 +
+ settings.gradle.kts                                |  27 +++
+ 38 files changed, 883 insertions(+)
+
+commit e414cef119999cea9a31ab085910d2dff23abf54
+Author:     Nguyễn Đăng Thắng (2415053122339) <2415053122339@fdt.ute.udn.vn>
+AuthorDate: Thu Dec 3 07:30:09 2026 +0700
+Commit:     Nguyễn Đăng Thắng (2415053122339) <2415053122339@fdt.ute.udn.vn>
+CommitDate: Thu Dec 3 07:30:09 2026 +0700
+
+    FDT Agent Autosave [07:30:09]: Tự động sao lưu tiến độ làm bài định kỳ
+
+ app/.gitignore                                     |   1 +
+ app/build.gradle.kts                               |  46 ++++
+ .../ExampleInstrumentedTest.kt                     |  24 ++
+ app/src/main/AndroidManifest.xml                   |  26 +++
+ .../nguyendangthang_2415053122339/MainActivity.kt  |  20 ++
+ app/src/main/keepRules/rules.keep                  |  12 +
+ .../main/res/drawable/ic_launcher_background.xml   | 170 ++++++++++++++
+ .../main/res/drawable/ic_launcher_foreground.xml   |  30 +++
+ app/src/main/res/layout/activity_main.xml          |  19 ++
+ app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml |   6 +
+ .../res/mipmap-anydpi-v26/ic_launcher_round.xml    |   6 +
+ app/src/main/res/mipmap-hdpi/ic_launcher.webp      | Bin 0 -> 1404 bytes
+ .../main/res/mipmap-hdpi/ic_launcher_round.webp    | Bin 0 -> 2898 bytes
+ app/src/main/res/mipmap-mdpi/ic_launcher.webp      | Bin 0 -> 982 bytes
+ .../main/res/mipmap-mdpi/ic_launcher_round.webp    | Bin 0 -> 1772 bytes
+ app/src/main/res/mipmap-xhdpi/ic_launcher.webp     | Bin 0 -> 1900 bytes
+ .../main/res/mipmap-xhdpi/ic_launcher_round.webp   | Bin 0 -> 3918 bytes
+ app/src/main/res/mipmap-xxhdpi/ic_launcher.webp    | Bin 0 -> 2884 bytes
+ .../main/res/mipmap-xxhdpi/ic_launcher_round.webp  | Bin 0 -> 5914 bytes
+ app/src/main/res/mipmap-xxxhdpi/ic_launcher.webp   | Bin 0 -> 3844 bytes
+ .../main/res/mipmap-xxxhdpi/ic_launcher_round.webp | Bin 0 -> 7778 bytes
+ app/src/main/res/values-night/themes.xml           |   7 +
+ app/src/main/res/values/colors.xml                 |   5 +
+ app/src/main/res/values/strings.xml                |   3 +
+ app/src/main/res/values/themes.xml                 |   9 +
+ app/src/main/res/xml/backup_rules.xml              |  13 ++
+ app/src/main/res/xml/data_extraction_rules.xml     |  19 ++
+ .../ExampleUnitTest.kt                             |  17 ++
+ build.gradle.kts                                   |   4 +
+ gradle.properties                                  |  19 ++
+ gradle/gradle-daemon-jvm.properties                |  12 +
+ gradle/libs.versions.toml                          |  24 ++
+ gradle/wrapper/gradle-wrapper.jar                  | Bin 0 -> 45457 bytes
+ gradle/wrapper/gradle-wrapper.properties           |   9 +
+ gradlew                                            | 251 +++++++++++++++++++++
+ gradlew.bat                                        |  94 ++++++++
+ local.properties                                   |  10 +
+ settings.gradle.kts                                |  27 +++
+ 38 files changed, 883 insertions(+)
+
+commit 6cc8db39f4f12a7e6c6c5f605357c0ff9947a306
+Author:     Nguyễn Đăng Thắng (2415053122339) <2415053122339@fdt.ute.udn.vn>
+AuthorDate: Thu Dec 3 07:23:56 2026 +0700
+Commit:     Nguyễn Đăng Thắng (2415053122339) <2415053122339@fdt.ute.udn.vn>
+CommitDate: Thu Dec 3 07:23:56 2026 +0700
+
+    FDT Agent: Initialized local project repository
+
+ .gitignore | 10 ++++++++++
+ 1 file changed, 10 insertions(+)
+

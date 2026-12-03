@@ -144,4 +144,3 @@ class MainActivity : AppCompatActivity() {
         binding.edtSoXuLy.error = null
         binding.edtGhiChu.error = null}
         }
-    
