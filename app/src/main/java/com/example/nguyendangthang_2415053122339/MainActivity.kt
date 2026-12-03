@@ -1,20 +1,50 @@
 package com.example.nguyendangthang_2415053122339
 
 import android.os.Bundle
-import androidx.activity.enableEdgeToEdge
+import androidx.appcompat.app.AlertDialog
 import androidx.appcompat.app.AppCompatActivity
-import androidx.core.view.ViewCompat
-import androidx.core.view.WindowInsetsCompat
-
+import androidx.recyclerview.widget.LinearLayoutManager
+import com.example.nguyendangthang_2415053122339.databinding.ActivityMainBinding
 class MainActivity : AppCompatActivity() {
+
+    private lateinit var binding: ActivityMainBinding
+    private val danhSachVatTu_2339 = mutableListOf<VatTu>()
+    private lateinit var adapter_2339: VatTuAdapter
+    private var demMa_2339: Int = 0
+    private var maDangChon_2339: String? = null
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        enableEdgeToEdge()
-        setContentView(R.layout.activity_main)
-        ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main)) { v, insets ->
-            val systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars())
-            v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom)
-            insets
+        binding = ActivityMainBinding.inflate(layoutInflater)
+        setContentView(binding.root)
+        adapter_2339 = VatTuAdapter(danhSachVatTu_2339) { itemClicked ->
+            val vatTuHienTai = danhSachVatTu_2339.find { it.maVatTu_2339 == itemClicked.maVatTu_2339 } ?: itemClicked
+            maDangChon_2339 = vatTuHienTai.maVatTu_2339
+            capNhatTxtDangChon_2339()
+            hienDialogChiTiet_2339(vatTuHienTai)
         }
+        binding.rvVatTu.layoutManager = LinearLayoutManager(this)
+        binding.rvVatTu.adapter = adapter_2339
+    }
+    private fun capNhatTxtDangChon_2339() {
+        val vt = danhSachVatTu_2339.find { it.maVatTu_2339 == maDangChon_2339 }
+        if (vt != null) {
+            binding.txtDangChon.text = "Đang chọn: ${vt.maVatTu_2339} · ${vt.tenVatTu_2339} · tồn đầu ${vt.tonDau_2339}"
+        } else {
+            binding.txtDangChon.text = "Đang chọn: Chưa chọn vật tư"
+        }
+    }
+    private fun hienDialogChiTiet_2339(vt: VatTu) {
+        val noiDung = """
+            Mã vật tư: ${vt.maVatTu_2339}
+            Tên đầy đủ: ${vt.tenVatTu_2339}
+            Tên viết tắt: ${vt.tenVietTat_2339}
+            Số lượng ban đầu: ${vt.tonDau_2339}
+            Nhóm phân loại: ${vt.nhomTonKho_2339}
+        """.trimIndent()
+        AlertDialog.Builder(this)
+            .setTitle("Chi tiết vật tư")
+            .setMessage(noiDung)
+            .setPositiveButton("Đóng", null)
+            .show()
     }
 }
