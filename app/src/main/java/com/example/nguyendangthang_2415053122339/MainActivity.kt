@@ -51,13 +51,27 @@ class MainActivity : AppCompatActivity() {
             .show()
     }
     fun themVatTu_2339() {
+        binding.edtTenVatTu.error = null
+        binding.edtTonDau.error = null
+
         val tenChuan = binding.edtTenVatTu.text.toString().chuanHoaTen_2339()
-        val tonDau = binding.edtTonDau.text.toString().trim().toInt()
+        val tonDau = binding.edtTonDau.text.toString().trim().toIntOrNull()
+
+        var hopLe = true
+        if (tenChuan.length !in 2..40) {
+            binding.edtTenVatTu.error = "Tên vật tư phải từ 2 đến 40 ký tự"
+            hopLe = false
+        }
+        if (tonDau == null || tonDau !in 1..9 || QuyTacVatTu_2339.phanLoai_2339(tonDau) == "Không hợp lệ") {
+            binding.edtTonDau.error = "Tồn đầu phải là số nguyên từ 1 đến 9"
+            hopLe = false
+        }
+        if (!hopLe) return
 
         demMa_2339++
         val maMoi = QuyTacVatTu_2339.taoMaVatTu_2339(demMa_2339)
         val vietTat = tenChuan.vietTatTen_2339()
-        val nhom = QuyTacVatTu_2339.phanLoai_2339(tonDau)
+        val nhom = QuyTacVatTu_2339.phanLoai_2339(tonDau!!)
         val vatTuMoi = VatTu(
             maVatTu_2339 = maMoi,
             tenVatTu_2339 = tenChuan,
@@ -73,4 +87,4 @@ class MainActivity : AppCompatActivity() {
         binding.edtTenVatTu.error = null
         binding.edtTonDau.error = null
     }
-}
+    }
