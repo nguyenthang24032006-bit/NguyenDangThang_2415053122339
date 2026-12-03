@@ -36,6 +36,13 @@ class MainActivity : AppCompatActivity() {
             binding.txtDangChon.text = "Đang chọn: Chưa chọn vật tư"
         }
     }
+    private fun capNhatTongKho_2339() {
+        val tongVatLy = danhSachVatTu_2339.sumOf { it.tonDau_2339 }
+        val tongCachLy = danhSachVatTu_2339.sumOf { it.daCachLy_2339 }
+        val tongKhaDung = tongVatLy - tongCachLy
+        binding.txtTong.text = "Tổng vật lý: $tongVatLy | Khả dụng: $tongKhaDung | Cách ly: $tongCachLy"
+    }
+
     private fun hienDialogChiTiet_2339(vt: VatTu) {
         val noiDung = """
             Mã vật tư: ${vt.maVatTu_2339}

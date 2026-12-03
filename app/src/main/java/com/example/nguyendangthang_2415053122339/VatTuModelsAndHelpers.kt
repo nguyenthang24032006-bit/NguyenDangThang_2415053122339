@@ -5,7 +5,10 @@ data class VatTu(
     val tenVatTu_2339: String,
     val tonDau_2339: Int,
     val tenVietTat_2339: String,
-    val nhomTonKho_2339: String
+    val nhomTonKho_2339: String,
+    val daCachLy_2339: Int = 0,
+    val soDot_2339: Int = 0,
+    val ghiChu_2339: String = ""
 )
 fun String.chuanHoaTen_2339(): String {
     return this.trim()

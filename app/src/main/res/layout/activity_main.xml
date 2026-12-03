@@ -50,5 +50,41 @@
         android:layout_width="match_parent"
         android:layout_height="0dp"
         android:layout_weight="1" />
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="6dp">
+        <EditText
+            android:id="@+id/edtSoXuLy"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:hint="SL cách ly"
+            android:inputType="number"
+            android:layout_marginEnd="6dp" />
+        <EditText
+            android:id="@+id/edtGhiChu"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1.5"
+            android:hint="Ghi chú lỗi (3-40 ký tự)"
+            android:inputType="text"
+            android:layout_marginEnd="6dp" />
+        <Button
+            android:id="@+id/btnXuLy"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Xử lý" />
+        <TextView
+            android:id="@+id/txtTong"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Tổng vật lý: 0 | Khả dụng: 0 | Cách ly: 0"
+            android:textStyle="bold"
+            android:textSize="14sp"
+            android:layout_marginTop="6dp"
+            android:layout_marginBottom="6dp" />
+    </LinearLayout>
 
-</LinearLayout>
+    </LinearLayout>
