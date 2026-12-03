@@ -94,4 +94,54 @@ class MainActivity : AppCompatActivity() {
         binding.edtTenVatTu.error = null
         binding.edtTonDau.error = null
     }
-    }
+    fun xuLyKho_2339() {
+        binding.edtSoXuLy.error = null
+        binding.edtGhiChu.error = null
+
+        val maChon = maDangChon_2339
+        if (maChon == null) {
+            binding.edtSoXuLy.error = "Vui lòng chọn vật tư cần cách ly"
+            return
+        }
+        val viTri = danhSachVatTu_2339.indexOfFirst { it.maVatTu_2339 == maChon }
+        if (viTri == -1) return
+
+        val hienTai = danhSachVatTu_2339[viTri]
+        val khaDungHienTai = hienTai.tonDau_2339 - hienTai.daCachLy_2339
+
+        if (khaDungHienTai <= 0) {
+            binding.edtSoXuLy.error = "Vật tư đã Cách ly toàn bộ, không thể xử lý thêm"
+            return
+        }
+        val soXuLy = binding.edtSoXuLy.text.toString().trim().toIntOrNull()
+        val ghiChuMoi = binding.edtGhiChu.text.toString().trim()
+        var hopLe = true
+
+        if (soXuLy == null || soXuLy <= 0) {
+            binding.edtSoXuLy.error = "Số xử lý phải là số nguyên dương (> 0)"
+            hopLe = false
+        } else if (soXuLy > khaDungHienTai) {
+            binding.edtSoXuLy.error = "Không được vượt quá số khả dụng ($khaDungHienTai)"
+            hopLe = false
+        }
+        if (ghiChuMoi.length !in 3..40) {
+            binding.edtGhiChu.error = "Ghi chú nguyên nhân phải từ 3 đến 40 ký tự"
+            hopLe = false
+        }
+
+        if (!hopLe) return
+        danhSachVatTu_2339[viTri] = hienTai.copy(
+            daCachLy_2339 = hienTai.daCachLy_2339 + soXuLy!!,
+            soDot_2339 = hienTai.soDot_2339 + 1,
+            ghiChu_2339 = ghiChuMoi
+        )
+        adapter_2339.notifyItemChanged(viTri)
+        capNhatTxtDangChon_2339()
+        capNhatTongKho_2339()
+
+        binding.edtSoXuLy.text.clear()
+        binding.edtGhiChu.text.clear()
+        binding.edtSoXuLy.error = null
+        binding.edtGhiChu.error = null}
+        }
+    
