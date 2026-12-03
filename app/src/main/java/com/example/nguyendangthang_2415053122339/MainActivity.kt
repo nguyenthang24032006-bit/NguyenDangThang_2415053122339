@@ -24,6 +24,9 @@ class MainActivity : AppCompatActivity() {
         }
         binding.rvVatTu.layoutManager = LinearLayoutManager(this)
         binding.rvVatTu.adapter = adapter_2339
+        binding.btnThem.setOnClickListener {
+            themVatTu_2339()
+        }
     }
     private fun capNhatTxtDangChon_2339() {
         val vt = danhSachVatTu_2339.find { it.maVatTu_2339 == maDangChon_2339 }
@@ -46,5 +49,28 @@ class MainActivity : AppCompatActivity() {
             .setMessage(noiDung)
             .setPositiveButton("Đóng", null)
             .show()
+    }
+    fun themVatTu_2339() {
+        val tenChuan = binding.edtTenVatTu.text.toString().chuanHoaTen_2339()
+        val tonDau = binding.edtTonDau.text.toString().trim().toInt()
+
+        demMa_2339++
+        val maMoi = QuyTacVatTu_2339.taoMaVatTu_2339(demMa_2339)
+        val vietTat = tenChuan.vietTatTen_2339()
+        val nhom = QuyTacVatTu_2339.phanLoai_2339(tonDau)
+        val vatTuMoi = VatTu(
+            maVatTu_2339 = maMoi,
+            tenVatTu_2339 = tenChuan,
+            tonDau_2339 = tonDau,
+            tenVietTat_2339 = vietTat,
+            nhomTonKho_2339 = nhom
+        )
+        danhSachVatTu_2339.add(vatTuMoi)
+        adapter_2339.notifyItemInserted(danhSachVatTu_2339.size - 1)
+
+        binding.edtTenVatTu.text.clear()
+        binding.edtTonDau.text.clear()
+        binding.edtTenVatTu.error = null
+        binding.edtTonDau.error = null
     }
 }
